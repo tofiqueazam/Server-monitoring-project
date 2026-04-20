@@ -1,0 +1,6 @@
+===== LOG ANALYSIS =====
+Errors:
+ERROR: Disk full
+ERROR: Memory leak
+Warning:
+WARNING: High CPU usage
